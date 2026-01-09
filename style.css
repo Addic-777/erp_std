@@ -1,0 +1,171 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef1f5;
+    margin: 0;
+    padding: 0;
+    color: #444;
+}
+
+/* Header */
+header {
+    background-color: #438eb9;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Main Container */
+.container {
+    padding: 15px;
+}
+
+/* Info Table */
+.info-table {
+    width: 100%;
+    max-width: 450px;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 25px;
+}
+
+.info-table td {
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.info-table td:first-child {
+    background-color: #fcfcfc;
+    width: 35%;
+}
+
+/* Section Cards */
+.section-card {
+    background-color: #ffffff;
+    border-top: 3px solid #d2d6de;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin: 0 0 15px 0;
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Buttons */
+.btn-pay {
+    background-color: #59ca9d;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: background 0.3s;
+}
+
+.btn-pay:hover {
+    background-color: #4bb38a;
+}
+
+/* Data Tables */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.fee-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.fee-table th, .fee-table td {
+    border: 1px solid #e1e1e1;
+    padding: 10px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.fee-table th {
+    background-color: #f8f8f8;
+    color: #666;
+}
+
+.receipt-link {
+    color: #438eb9;
+    text-decoration: none;
+}
+
+.receipt-link:hover {
+    text-decoration: underline;
+}
+
+.modal-overlay {
+    display: none; /* Controlled by JS */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.notice-box {
+    background: white;
+    width: 90%;
+    max-width: 350px;
+    border-radius: 8px;
+    text-align: center;
+    overflow: hidden;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.notice-header {
+    background-color: #3a8fb7;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.notice-body {
+    padding: 25px 20px;
+    font-size: 1rem;
+    color: #333;
+}
+
+.ok-btn {
+    background-color: #3a8fb7;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.ok-btn:hover {
+    background-color: #2e7394;
+}
